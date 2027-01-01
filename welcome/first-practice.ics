@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bamdad AC//Orientation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bamdad-ac-first-practice-20270104@bamdadac.org
+DTSTAMP:20261231T000000Z
+DTSTART:20270104T233000Z
+DTEND:20270105T020000Z
+SUMMARY:Bamdad AC - Planned first practice
+LOCATION:Howe Park\, Sacramento\, California
+DESCRIPTION:Planned session. Confirm schedule with Bamdad AC before attending.
+END:VEVENT
+END:VCALENDAR
